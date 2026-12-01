@@ -1,20 +1,5 @@
 // Fixes applied to Xalia's main.gudl for Proton. Update these in xalia-fixups.gudl.
 
-if (class_name == "BmLauncher.FormControls") {
-    supported: not child_matches(not supported);
-}
-
-if (class_name == "NxApp" and process_name == "DXMD" and not clipchildren) {
-    application_supports_gamepad: false;
-}
-
-if (class_name.endswith("NxApp") and class_name != "GameNxApp" and clipchildren) {
-    application_supports_gamepad: true;
-}
-
-if (class_name == "NixxesLC2" and clipchildren) {
-    application_supports_gamepad: true;
-}
 /* Default UI description, language subject to change as it develops */
 
 // Control configuration
@@ -1247,6 +1232,11 @@ if (is_hwnd_tab_control) {
 
 if (is_hwnd_listbox) {
     supported: not ownerdrawvariable;
+}
+
+if (parent.is_root and win32_class_name == "ComboLBox") {
+    // We won't be highlighting any of the items here so no need to keep track of them
+    recurse: false;
 }
 
 if (is_hwnd_listbox_item) {
