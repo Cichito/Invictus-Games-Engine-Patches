@@ -3,29 +3,29 @@ WINE REGISTRY Version 2
 
 #arch=win64
 
-[AppEvents\\Schemes\\Apps\\Explorer\\Navigating\\.Current] 1795610932
-#time=1dd7cdb530efc88
+[AppEvents\\Schemes\\Apps\\Explorer\\Navigating\\.Current] 1796320452
+#time=1dd834f4dea773a
 @=""
 
-[Control Panel\\Accessibility\\AudioDescription] 1795610928
-#time=1dd7cdb50e86e44
+[Control Panel\\Accessibility\\AudioDescription] 1796320449
+#time=1dd834f4bf8079e
 "Locale"=dword:00000000
 "On"="0"
 
-[Control Panel\\Accessibility\\Blind Access] 1795610928
-#time=1dd7cdb50e85634
+[Control Panel\\Accessibility\\Blind Access] 1796320449
+#time=1dd834f4bf7fbb4
 "On"="0"
 
-[Control Panel\\Accessibility\\Keyboard Preference] 1795610928
-#time=1dd7cdb50e83dc0
+[Control Panel\\Accessibility\\Keyboard Preference] 1796320449
+#time=1dd834f4bf7ed7c
 "On"="1"
 
-[Control Panel\\Accessibility\\ShowSounds] 1795610928
-#time=1dd7cdb50e85b52
+[Control Panel\\Accessibility\\ShowSounds] 1796320449
+#time=1dd834f4bf7feb6
 "On"="0"
 
-[Control Panel\\Colors] 1795610932
-#time=1dd7cdb53323702
+[Control Panel\\Colors] 1796320452
+#time=1dd834f4e0d156a
 "ActiveBorder"="255 255 255"
 "ActiveTitle"="50 150 250"
 "AppWorkSpace"="128 128 128"
@@ -58,8 +58,8 @@ WINE REGISTRY Version 2
 "WindowFrame"="158 158 158"
 "WindowText"="0 0 0"
 
-[Control Panel\\Desktop] 1795610932
-#time=1dd7cdb53325278
+[Control Panel\\Desktop] 1796320452
+#time=1dd834f4e0d2da2
 "ActiveWndTrackTimeout"=dword:00000000
 "BlockSendInputResets"="0"
 "CaretWidth"=dword:00000001
@@ -85,8 +85,8 @@ WINE REGISTRY Version 2
 "WheelScrollChars"="3"
 "WheelScrollLines"="3"
 
-[Control Panel\\Desktop\\WindowMetrics] 1795610932
-#time=1dd7cdb53324fda
+[Control Panel\\Desktop\\WindowMetrics] 1796320452
+#time=1dd834f4e0d2b68
 "BorderWidth"="1"
 "CaptionFont"=hex:0a,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,\
 00,00,00,01,00,00,00,00,54,00,61,00,68,00,6f,00,6d,00,61,00,00,00,00,00,00,\
@@ -125,8 +125,8 @@ WINE REGISTRY Version 2
 00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,\
 00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00,00
 
-[Control Panel\\International] 1795610928
-#time=1dd7cdb50db0bfa
+[Control Panel\\International] 1796320449
+#time=1dd834f4beb5170
 "iCalendarType"="1"
 "iCountry"="1"
 "iCurrDigits"="2"
@@ -169,22 +169,22 @@ WINE REGISTRY Version 2
 "sTimeFormat"="h:mm:ss tt"
 "sYearMonth"="MMMM yyyy"
 
-[Control Panel\\International\\Geo] 1795610928
-#time=1dd7cdb50db0ce0
+[Control Panel\\International\\Geo] 1796320449
+#time=1dd834f4beb529c
 "Name"="US"
 "Nation"="244"
 
-[Control Panel\\International\\\xd83c\xdf0e\xd83c\xdf0f\xd83c\xdf0d] 1795610928
-#time=1dd7cdb50db0128
+[Control Panel\\International\\\xd83c\xdf0e\xd83c\xdf0f\xd83c\xdf0d] 1796320449
+#time=1dd834f4beb431a
 "Currencies"="USD"
 
-[Control Panel\\Keyboard] 1795610928
-#time=1dd7cdb50e83f28
+[Control Panel\\Keyboard] 1796320449
+#time=1dd834f4bf7ee44
 "KeyboardDelay"="1"
 "KeyboardSpeed"="31"
 
-[Control Panel\\Mouse] 1795610928
-#time=1dd7cdb50e8641c
+[Control Panel\\Mouse] 1796320449
+#time=1dd834f4bf80136
 "ActiveWindowTracking"=dword:00000000
 "DoubleClickHeight"="4"
 "DoubleClickSpeed"="500"
@@ -199,69 +199,69 @@ WINE REGISTRY Version 2
 "SnapToDefaultButton"="0"
 "SwapMouseButtons"="0"
 
-[Control Panel\\Sound] 1795610928
-#time=1dd7cdb50e8143a
+[Control Panel\\Sound] 1796320449
+#time=1dd834f4bf7d2b0
 "Beep"="Yes"
 
-[Environment] 1795610931
-#time=1dd7cdb5265773a
+[Environment] 1796320451
+#time=1dd834f4d518f84
 "TEMP"="C:\\users\\steamuser\\AppData\\Local\\Temp"
 "TMP"="C:\\users\\steamuser\\AppData\\Local\\Temp"
 
-[Keyboard Layout\\Preload] 1795610928
-#time=1dd7cdb50e802ec
+[Keyboard Layout\\Preload] 1796320449
+#time=1dd834f4bf7c842
 "1"="00000409"
 
-[Software\\Microsoft\\Internet Explorer\\Main] 1795610932
-#time=1dd7cdb5309a9f4
+[Software\\Microsoft\\Internet Explorer\\Main] 1796320452
+#time=1dd834f4de3fa90
 "Search Page"="https://www.google.com"
 "Start Page"="https://www.winehq.org"
 
-[Software\\Microsoft\\Internet Explorer\\Main\\FeatureControl] 1795610930
-#time=1dd7cdb51f96cd4
+[Software\\Microsoft\\Internet Explorer\\Main\\FeatureControl] 1796320450
+#time=1dd834f4ceefb26
 
-[Software\\Microsoft\\Internet Explorer\\Settings] 1795610932
-#time=1dd7cdb5309acd8
+[Software\\Microsoft\\Internet Explorer\\Settings] 1796320452
+#time=1dd834f4de3fcca
 "Text Color"="0,0,0"
 
-[Software\\Microsoft\\Protected Storage System Provider] 1795610932
-#time=1dd7cdb530efde6
+[Software\\Microsoft\\Protected Storage System Provider] 1796320452
+#time=1dd834f4dea78ac
 
-[Software\\Microsoft\\SystemCertificates\\CA\\Certificates] 1795610935
-#time=1dd7cdb550811c8
+[Software\\Microsoft\\SystemCertificates\\CA\\Certificates] 1796320455
+#time=1dd834f4f98a746
 
-[Software\\Microsoft\\SystemCertificates\\CA\\CRLs] 1795610935
-#time=1dd7cdb55081362
+[Software\\Microsoft\\SystemCertificates\\CA\\CRLs] 1796320455
+#time=1dd834f4f98aa2a
 
-[Software\\Microsoft\\SystemCertificates\\CA\\CTLs] 1795610935
-#time=1dd7cdb550814f2
+[Software\\Microsoft\\SystemCertificates\\CA\\CTLs] 1796320455
+#time=1dd834f4f98ad18
 
-[Software\\Microsoft\\SystemCertificates\\My\\Certificates] 1795610935
-#time=1dd7cdb550820c8
+[Software\\Microsoft\\SystemCertificates\\My\\Certificates] 1796320455
+#time=1dd834f4f98c2da
 
-[Software\\Microsoft\\SystemCertificates\\My\\CRLs] 1795610935
-#time=1dd7cdb55082262
+[Software\\Microsoft\\SystemCertificates\\My\\CRLs] 1796320455
+#time=1dd834f4f98c596
 
-[Software\\Microsoft\\SystemCertificates\\My\\CTLs] 1795610935
-#time=1dd7cdb550823f2
+[Software\\Microsoft\\SystemCertificates\\My\\CTLs] 1796320455
+#time=1dd834f4f98c848
 
-[Software\\Microsoft\\SystemCertificates\\Trust\\Certificates] 1795610935
-#time=1dd7cdb55082fb4
+[Software\\Microsoft\\SystemCertificates\\Trust\\Certificates] 1796320455
+#time=1dd834f4f98dd92
 
-[Software\\Microsoft\\SystemCertificates\\Trust\\CRLs] 1795610935
-#time=1dd7cdb55083144
+[Software\\Microsoft\\SystemCertificates\\Trust\\CRLs] 1796320455
+#time=1dd834f4f98e076
 
-[Software\\Microsoft\\SystemCertificates\\Trust\\CTLs] 1795610935
-#time=1dd7cdb550832de
+[Software\\Microsoft\\SystemCertificates\\Trust\\CTLs] 1796320455
+#time=1dd834f4f98e350
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced] 1795610932
-#time=1dd7cdb530c5e9c
+[Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced] 1796320452
+#time=1dd834f4de78ce6
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FileExts] 1795610932
-#time=1dd7cdb530c6018
+[Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\FileExts] 1796320452
+#time=1dd834f4de78f2a
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Shell Folders] 1795610931
-#time=1dd7cdb526311ac
+[Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Shell Folders] 1796320451
+#time=1dd834f4d4f2780
 "Administrative Tools"="C:\\users\\steamuser\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools"
 "AppData"="C:\\users\\steamuser\\AppData\\Roaming"
 "Cache"="C:\\users\\steamuser\\AppData\\Local\\Microsoft\\Windows\\INetCache"
@@ -290,8 +290,8 @@ WINE REGISTRY Version 2
 "{A520A1A4-1780-4FF6-BD18-167343C5AF16}"="C:\\users\\steamuser\\AppData\\LocalLow"
 "{BFB9D5E0-C6A9-404C-B2B2-AE6DB6AF4968}"="C:\\users\\steamuser\\Links"
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\User Shell Folders] 1795610931
-#time=1dd7cdb52631274
+[Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\User Shell Folders] 1796320451
+#time=1dd834f4d4f2848
 "__WineVistaPaths"=dword:00000001
 "Administrative Tools"=str(2):"%USERPROFILE%\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools"
 "AppData"=str(2):"%USERPROFILE%\\AppData\\Roaming"
@@ -321,28 +321,28 @@ WINE REGISTRY Version 2
 "{A520A1A4-1780-4FF6-BD18-167343C5AF16}"=str(2):"%USERPROFILE%\\AppData\\LocalLow"
 "{BFB9D5E0-C6A9-404C-B2B2-AE6DB6AF4968}"=str(2):"%USERPROFILE%\\Links"
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\ImmersiveShell] 1795610932
-#time=1dd7cdb530c6306
+[Software\\Microsoft\\Windows\\CurrentVersion\\ImmersiveShell] 1796320452
+#time=1dd834f4de7938a
 "TabletMode"=dword:00000000
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings] 1795610935
-#time=1dd7cdb551d2040
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings] 1796320455
+#time=1dd834f4fb6b222
 "ProxyEnable"=dword:00000000
 "User Agent"="Mozilla/4.0 (compatible; MSIE 8.0; Win32)"
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap] 1795610932
-#time=1dd7cdb52e6747a
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap] 1796320452
+#time=1dd834f4dc30808
 @=""
 "IntranetName"=dword:00000001
 "ProxyByPass"=dword:00000001
 "UNCAsIntranet"=dword:00000001
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\Domains] 1795610932
-#time=1dd7cdb52e66ef8
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\Domains] 1796320452
+#time=1dd834f4dc3034e
 @=""
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\ProtocolDefaults] 1795610932
-#time=1dd7cdb52e66854
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\ProtocolDefaults] 1796320452
+#time=1dd834f4dc2fdb8
 @=""
 "@ivt"=dword:00000001
 "file"=dword:00000003
@@ -350,16 +350,16 @@ WINE REGISTRY Version 2
 "http"=dword:00000003
 "https"=dword:00000003
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\Ranges] 1795610932
-#time=1dd7cdb52e6759c
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\Ranges] 1796320452
+#time=1dd834f4dc308f8
 @=""
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones] 1795610932
-#time=1dd7cdb52eb7f4c
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones] 1796320452
+#time=1dd834f4dc732f2
 @=""
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\0] 1795610932
-#time=1dd7cdb52e7b934
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\0] 1796320452
+#time=1dd834f4dc414e6
 @=""
 "1001"=dword:00000000
 "1004"=dword:00000000
@@ -397,8 +397,8 @@ WINE REGISTRY Version 2
 "Flags"=dword:00000021
 "Icon"="explorer.exe#0100"
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\1] 1795610932
-#time=1dd7cdb52e8f8da
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\1] 1796320452
+#time=1dd834f4dc51dbe
 @=""
 "1001"=dword:00000001
 "1004"=dword:00000003
@@ -438,8 +438,8 @@ WINE REGISTRY Version 2
 "MinLevel"=dword:00010000
 "RecommendedLevel"=dword:00010500
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\2] 1795610932
-#time=1dd7cdb52ea374a
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\2] 1796320452
+#time=1dd834f4dc624ac
 @=""
 "1001"=dword:00000000
 "1004"=dword:00000001
@@ -479,8 +479,8 @@ WINE REGISTRY Version 2
 "MinLevel"=dword:00010000
 "RecommendedLevel"=dword:00010000
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\3] 1795610932
-#time=1dd7cdb52eb78b2
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\3] 1796320452
+#time=1dd834f4dc72d7a
 @=""
 "1001"=dword:00000001
 "1004"=dword:00000003
@@ -520,8 +520,8 @@ WINE REGISTRY Version 2
 "MinLevel"=dword:00011000
 "RecommendedLevel"=dword:00011000
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\4] 1795610932
-#time=1dd7cdb52ecbac4
+[Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\Zones\\4] 1796320452
+#time=1dd834f4dc838c8
 @=""
 "1001"=dword:00000003
 "1004"=dword:00000003
@@ -561,11 +561,11 @@ WINE REGISTRY Version 2
 "MinLevel"=dword:00012000
 "RecommendedLevel"=dword:00012000
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\Run] 1795610932
-#time=1dd7cdb530c6478
+[Software\\Microsoft\\Windows\\CurrentVersion\\Run] 1796320452
+#time=1dd834f4de795b0
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\ThemeManager] 1795610932
-#time=1dd7cdb53318276
+[Software\\Microsoft\\Windows\\CurrentVersion\\ThemeManager] 1796320452
+#time=1dd834f4e0c68a4
 "ColorName"="Blue"
 "DllName"="C:\\windows\\resources\\themes\\light\\light.msstyles"
 "FlatMenu"=dword:00000000
@@ -599,8 +599,8 @@ ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,00,00,01,00,00,00,\
 "SizeName"="NormalSize"
 "ThemeActive"="1"
 
-[Software\\Microsoft\\Windows\\CurrentVersion\\ThemeManager\\Control Panel\\Colors] 1795610932
-#time=1dd7cdb53317894
+[Software\\Microsoft\\Windows\\CurrentVersion\\ThemeManager\\Control Panel\\Colors] 1796320452
+#time=1dd834f4e0c5fee
 "ActiveBorder"="212 208 200"
 "ActiveTitle"="10 36 106"
 "AppWorkSpace"="128 128 128"
@@ -633,166 +633,166 @@ ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,00,00,01,00,00,00,\
 "WindowFrame"="0 0 0"
 "WindowText"="0 0 0"
 
-[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations\\ftp\\UserChoice] 1795610932
-#time=1dd7cdb530f366c
+[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations\\ftp\\UserChoice] 1796320452
+#time=1dd834f4deab13c
 "ProgId"="ftp"
 
-[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations\\http\\UserChoice] 1795610932
-#time=1dd7cdb530f43aa
+[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations\\http\\UserChoice] 1796320452
+#time=1dd834f4deabe8e
 "ProgId"="http"
 
-[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations\\https\\UserChoice] 1795610932
-#time=1dd7cdb530f5156
+[Software\\Microsoft\\Windows\\Shell\\Associations\\UrlAssociations\\https\\UserChoice] 1796320452
+#time=1dd834f4deacbd6
 "ProgId"="https"
 
-[Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon] 1795610932
-#time=1dd7cdb530c6c52
+[Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon] 1796320452
+#time=1dd834f4de7a136
 
-[Software\\Valve\\Steam] 1795610932
-#time=1dd7cdb5334cf80
+[Software\\Valve\\Steam] 1796320452
+#time=1dd834f4e0f7c6a
 "SteamExe"="C:\\Program Files (x86)\\Steam\\Steam.exe"
 "SteamPath"="C:\\Program Files (x86)\\Steam"
 
-[Software\\Valve\\Steam\\ActiveProcess] 1795610932
-#time=1dd7cdb5334dd5e
+[Software\\Valve\\Steam\\ActiveProcess] 1796320452
+#time=1dd834f4e0f884a
 "PID"=dword:0000fffe
 "SteamClientDll"="C:\\Program Files (x86)\\Steam\\steamclient.dll"
 "SteamClientDll64"="C:\\Program Files (x86)\\Steam\\steamclient64.dll"
 "SteamPath"="C:\\Program Files (x86)\\Steam"
 
-[Software\\Wine\\AppDefaults\\ActOfWar.exe] 1795610932
-#time=1dd7cdb5311947a
+[Software\\Wine\\AppDefaults\\ActOfWar.exe] 1796320452
+#time=1dd834f4ded0158
 "Version"="winxp"
 
-[Software\\Wine\\AppDefaults\\Avengers.exe\\DllOverrides] 1795610932
-#time=1dd7cdb531120ee
+[Software\\Wine\\AppDefaults\\Avengers.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec8d72
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\BlackOps3.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310dd3c
+[Software\\Wine\\AppDefaults\\BlackOps3.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec4d08
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\DarkOmen.exe] 1795610932
-#time=1dd7cdb531196a0
+[Software\\Wine\\AppDefaults\\DarkOmen.exe] 1796320452
+#time=1dd834f4ded0388
 "Version"="winxp"
 
-[Software\\Wine\\AppDefaults\\DIRT5.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310f2c2
+[Software\\Wine\\AppDefaults\\DIRT5.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec61a8
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\FarCry5.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53116a90
+[Software\\Wine\\AppDefaults\\FarCry5.exe\\DllOverrides] 1796320452
+#time=1dd834f4decd7aa
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\FarCryNewDawn.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53116162
+[Software\\Wine\\AppDefaults\\FarCryNewDawn.exe\\DllOverrides] 1796320452
+#time=1dd834f4decce7c
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\ffxvi.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53114f10
+[Software\\Wine\\AppDefaults\\ffxvi.exe\\DllOverrides] 1796320452
+#time=1dd834f4decbc20
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\ffxvi_demo.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53115834
+[Software\\Wine\\AppDefaults\\ffxvi_demo.exe\\DllOverrides] 1796320452
+#time=1dd834f4decc558
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\gotg.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53110898
+[Software\\Wine\\AppDefaults\\gotg.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec7684
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\GW2.Main_Win64_Retail.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53113354
+[Software\\Wine\\AppDefaults\\GW2.Main_Win64_Retail.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec9fec
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\h1_mp64_ship.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310c9f0
+[Software\\Wine\\AppDefaults\\h1_mp64_ship.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec3aa2
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\h1_sp64_ship.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310c05e
+[Software\\Wine\\AppDefaults\\h1_sp64_ship.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec317e
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\Imperiums.exe] 1795610932
-#time=1dd7cdb531116c6
+[Software\\Wine\\AppDefaults\\Imperiums.exe] 1796320452
+#time=1dd834f4dec8408
 "Version"="win11"
 
-[Software\\Wine\\AppDefaults\\iw7_ship.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310d3a0
+[Software\\Wine\\AppDefaults\\iw7_ship.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec43da
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\Maine-Win64-Shipping.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5311b8ce
+[Software\\Wine\\AppDefaults\\Maine-Win64-Shipping.exe\\DllOverrides] 1796320452
+#time=1dd834f4ded25ca
 
-[Software\\Wine\\AppDefaults\\msedgewebview2.exe] 1795610932
-#time=1dd7cdb53111482
+[Software\\Wine\\AppDefaults\\msedgewebview2.exe] 1796320452
+#time=1dd834f4dec81d8
 "Version"="win7"
 
-[Software\\Wine\\AppDefaults\\NFS16.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310e6d8
+[Software\\Wine\\AppDefaults\\NFS16.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec5640
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\Paradox Launcher.exe] 1795610932
-#time=1dd7cdb5310ff10
+[Software\\Wine\\AppDefaults\\Paradox Launcher.exe] 1796320452
+#time=1dd834f4dec6d6a
 
-[Software\\Wine\\AppDefaults\\Pentiment.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5311af6e
+[Software\\Wine\\AppDefaults\\Pentiment.exe\\DllOverrides] 1796320452
+#time=1dd834f4ded1c6a
 
-[Software\\Wine\\AppDefaults\\rayne1.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53117440
+[Software\\Wine\\AppDefaults\\rayne1.exe\\DllOverrides] 1796320452
+#time=1dd834f4dece100
 "d3d8"="native"
 
-[Software\\Wine\\AppDefaults\\rayne2.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53117d64
+[Software\\Wine\\AppDefaults\\rayne2.exe\\DllOverrides] 1796320452
+#time=1dd834f4decea42
 "d3d8"="native"
 
-[Software\\Wine\\AppDefaults\\RDR2.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5311920e
+[Software\\Wine\\AppDefaults\\RDR2.exe\\DllOverrides] 1796320452
+#time=1dd834f4decfeec
 "vulkan-1"="native"
 
-[Software\\Wine\\AppDefaults\\RelicCardinal.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5311123e
+[Software\\Wine\\AppDefaults\\RelicCardinal.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec7fa8
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\RiftApart.exe\\DllOverrides] 1795610932
-#time=1dd7cdb531145e2
+[Software\\Wine\\AppDefaults\\RiftApart.exe\\DllOverrides] 1796320452
+#time=1dd834f4decb2b6
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\s2_mp64_ship.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310b6c2
+[Software\\Wine\\AppDefaults\\s2_mp64_ship.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec285a
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\s2_sp64_ship.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310ad30
+[Software\\Wine\\AppDefaults\\s2_sp64_ship.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec1f2c
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\ShadowOfWar.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310e926
+[Software\\Wine\\AppDefaults\\ShadowOfWar.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec5866
 "amd_ags_x64"="disabled"
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\Spider-Man.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53113c8c
+[Software\\Wine\\AppDefaults\\Spider-Man.exe\\DllOverrides] 1796320452
+#time=1dd834f4deca924
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\starwarssquadrons.exe\\DllOverrides] 1795610932
-#time=1dd7cdb53112a1c
+[Software\\Wine\\AppDefaults\\starwarssquadrons.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec96aa
 "atiadlxx"="builtin"
 
-[Software\\Wine\\AppDefaults\\TDUSC.exe\\DllOverrides] 1795610932
-#time=1dd7cdb531099ee
+[Software\\Wine\\AppDefaults\\TDUSC.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec0c6c
 "xinput1_3"="native,builtin"
 
-[Software\\Wine\\AppDefaults\\WRCG.exe\\DllOverrides] 1795610932
-#time=1dd7cdb5310a394
+[Software\\Wine\\AppDefaults\\WRCG.exe\\DllOverrides] 1796320452
+#time=1dd834f4dec15ea
 "xinput1_3"="native,builtin"
 
-[Software\\Wine\\Debug] 1795610932
-#time=1dd7cdb530d2d90
+[Software\\Wine\\Debug] 1796320452
+#time=1dd834f4de8a7f2
 "RelayExclude"="ntdll.RtlEnterCriticalSection;ntdll.RtlTryEnterCriticalSection;ntdll.RtlLeaveCriticalSection;kernel32.48;kernel32.49;kernel32.94;kernel32.95;kernel32.96;kernel32.97;kernel32.98;kernel32.TlsGetValue;kernel32.TlsSetValue;kernel32.FlsGetValue;kernel32.FlsSetValue;kernel32.SetLastError"
 "RelayFromExclude"="winex11.drv;winemac.drv;user32;gdi32;advapi32;kernel32"
 
-[Software\\Wine\\DllOverrides] 1795610932
-#time=1dd7cdb531059f2
+[Software\\Wine\\DllOverrides] 1796320452
+#time=1dd834f4debcfae
 "api-ms-win-crt-conio-l1-1-0"="native,builtin"
 "api-ms-win-crt-heap-l1-1-0"="native,builtin"
 "api-ms-win-crt-locale-l1-1-0"="native,builtin"
@@ -828,35 +828,35 @@ ff,ff,00,00,00,00,00,00,00,00,00,00,00,00,90,01,00,00,00,00,00,01,00,00,00,\
 "vcruntime140"="native,builtin"
 "vcruntime140_1"="native,builtin"
 
-[Software\\Wine\\Fonts] 1795610932
-#time=1dd7cdb530ddfe2
+[Software\\Wine\\Fonts] 1796320452
+#time=1dd834f4de959f4
 "Codepages"="1252,437"
 "LogPixels"=dword:00000060
 
-[Software\\Wine\\Fonts\\External Fonts] 1795610928
-#time=1dd7cdb50e7d45c
+[Software\\Wine\\Fonts\\External Fonts] 1796320449
+#time=1dd834f4bf7a3d0
 
-[Software\\Wine\\Fonts\\Replacements] 1795610932
-#time=1dd7cdb530de712
+[Software\\Wine\\Fonts\\Replacements] 1796320452
+#time=1dd834f4de96138
 "Palatino Linotype"="Times New Roman"
 "Segoe UI"="Times New Roman"
 "Segoe UI Semibold"="Times New Roman"
-"Verdana"="Times New Roman"
+"Verdana"="Arial"
 
-[Software\\Wine\\WineDbg] 1795610932
-#time=1dd7cdb530d3074
+[Software\\Wine\\WineDbg] 1796320452
+#time=1dd834f4de8aad6
 "ShowCrashDialog"=dword:00000000
 
-[Volatile Environment] 1795610935
-#time=1dd7cdb5517d572
+[Volatile Environment] 1796320455
+#time=1dd834f4fb15f66
 "APPDATA"="C:\\users\\steamuser\\AppData\\Roaming"
 "CLIENTNAME"="Console"
 "HOMEDRIVE"="C:"
 "HOMEPATH"="\\users\\steamuser"
 "HOMESHARE"=""
 "LOCALAPPDATA"="C:\\users\\steamuser\\AppData\\Local"
-"LOGONSERVER"="\\\\RUNNER-3GSI--70"
+"LOGONSERVER"="\\\\RUNNER-I5IQBPLY"
 "SESSIONNAME"="Console"
-"USERDOMAIN"="RUNNER-3GSI--70"
+"USERDOMAIN"="RUNNER-I5IQBPLY"
 "USERNAME"="steamuser"
 "USERPROFILE"="C:\\users\\steamuser"
